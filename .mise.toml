@@ -1,0 +1,7 @@
+[tools]
+python = "3.13"   # 由 mise 统一锁定 Python 版本
+
+[settings]
+# 告诉 mise 的 Python 插件直接去对接并识别 uv 的锁文件
+python.uv_venv_auto = "source"
+
